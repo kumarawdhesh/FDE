@@ -1,5 +1,4 @@
-# FDE
-Forward Deployed Engineer
+# FDE : Forward Deployed Engineer
 Forward Deployed Engineer (FDE) is one of the interesting career paths emerging at the intersection of Software Engineering, AI Engineering, Cloud Architecture, and Customer-facing Technical Consulting.
 If you want to move into AI engineering, work with enterprise customers, build real-world AI solutions, and eventually become an AI Solutions Architect, FDE is a strong career direction.
 
